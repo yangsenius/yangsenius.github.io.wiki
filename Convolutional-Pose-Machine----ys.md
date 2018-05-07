@@ -1,6 +1,6 @@
 Welcome to the yangsen's wiki!
 
-# 论文阅读 Convolutional Pose Machines 
+#  Convolutional Pose Machines 
 
 ## 概述
 
